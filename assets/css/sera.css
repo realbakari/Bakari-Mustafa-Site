@@ -1,0 +1,314 @@
+/* SERA: the landing, support and privacy pages.
+   Built on the site's tokens (--text-*, --bg-*, --border-*) so light and dark follow the site.
+   The system face, one compact scale, whitespace instead of boxes. The blue of SERA's halo,
+   from its icon, marks the one prominent action; nothing else is coloured. */
+
+.page-content .sera {
+  --sera-accent: #0a6cdf;       /* the halo's blue: the download button */
+  --sera-ink: #0a5fc4;          /* blue as a focus ring on white */
+  --sera-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+  container: sera / inline-size;
+  font-family: var(--sera-sans);
+  color: var(--text-primary);
+  padding-bottom: 4rem;
+}
+[data-theme="dark"] .page-content .sera {
+  --sera-accent: #0a6cdf;
+  --sera-ink: #6fb1ff;
+}
+.page-content .sera h1,
+.page-content .sera h2,
+.page-content .sera h3 { font-family: var(--sera-sans); }
+.page-content .sera p { padding: 0 !important; }
+.page-content .sera a { text-decoration: none; }
+.page-content .sera img { display: block; max-width: 100%; height: auto; }
+.page-content .sera a:focus-visible { outline: 2px solid var(--sera-ink); outline-offset: 3px; border-radius: 4px; }
+
+/* ── Hero ─────────────────────────────────────────────────────── */
+.page-content .sera .sera-hero {
+  text-align: center;
+  margin: 4rem auto 3rem;
+  max-width: 720px;
+}
+.page-content .sera .sera-icon {
+  width: 104px;
+  height: 104px;
+  margin: 0 auto 1.5rem;
+}
+.page-content .sera .sera-eyebrow {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem !important;
+}
+.page-content .sera .sera-hero h1 {
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+  margin: 0 0 1rem;
+}
+.page-content .sera .sera-lede {
+  font-size: clamp(1.0625rem, 2vw, 1.25rem);
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0 auto 2rem !important;
+  max-width: 32em;
+}
+.page-content .sera .sera-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.page-content .sera .sera-button {
+  display: inline-flex;
+  align-items: center;
+  height: 44px;
+  padding: 0 1.125rem;
+  border-radius: 10px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  background: var(--sera-accent);
+  color: #fff !important;
+}
+.page-content .sera .sera-button:hover { background: color-mix(in srgb, var(--sera-accent), #000 10%); }
+.page-content .sera .sera-meta span,
+.page-content .sera .sera-meta a { white-space: nowrap; }
+.page-content .sera .sera-meta {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-tertiary);
+}
+
+/* ── Scenes: each slot holds its scene's shape before the script runs ── */
+.page-content .sera .sera-stage { position: relative; width: 100%; margin: 0 auto; }
+.page-content .sera .sera-stage-fallback { width: 100%; height: 100%; object-fit: cover; object-position: top left; }
+.page-content .sera .sera-hero-stage { aspect-ratio: 1000 / 560; max-width: 1000px; margin-bottom: 5rem; }
+.page-content .sera .sera-hero-stage .sera-stage-fallback { border-radius: 14px; }
+.page-content .sera .sera-scene { container: seras / inline-size; }
+.page-content .sera .sera-scene .sera-stage { max-width: 520px; }
+.page-content .sera .sera-stage.is-cards { aspect-ratio: 520 / 480; }
+.page-content .sera .sera-stage.is-changes { aspect-ratio: 520 / 440; }
+.page-content .sera .sera-stage.is-fleet { aspect-ratio: 520 / 426; }
+
+/* ── Sections ─────────────────────────────────────────────────── */
+.page-content .sera .sera-stack,
+.page-content .sera .sera-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  margin: 0 0 6rem;
+}
+.page-content .sera .sera-stack { align-items: start; }
+.page-content .sera .sera-row { align-items: center; }
+.page-content .sera .sera-row.is-flipped { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.page-content .sera .sera-row.is-flipped .sera-copy { order: 2; }
+/* Two classes deep, to settle over the site's long-form heading sizes */
+.page-content .sera .sera-copy h2,
+.page-content .sera .sera-closing h2 {
+  font-size: clamp(1.5rem, 2.6vw, 1.875rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.2;
+  margin: 0 0 0.875rem;
+}
+.page-content .sera .sera-copy > p {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 0 1.25rem !important;
+}
+.page-content .sera .sera-copy > p:last-child { margin-bottom: 0 !important; }
+.page-content .sera .sera-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.page-content .sera .sera-points li {
+  margin: 0;
+  padding: 0 0 0 1.3em; /* the site's dash hangs 1.3em left: keep it inside the column */
+  font-size: 0.9875rem;
+  line-height: 1.55;
+}
+.page-content .sera .sera-points li::before { color: var(--text-tertiary); }
+.page-content .sera .sera-points li + li { margin-top: 0.75rem; }
+.page-content .sera .sera-kbd {
+  font-family: inherit;
+  font-size: 0.875em;
+  font-weight: 500;
+  padding: 0.05em 0.4em;
+  border-radius: 5px;
+  background: var(--bg-tertiary);
+  white-space: nowrap;
+}
+
+/* Two subjects side by side, words only */
+.page-content .sera .sera-pair {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem clamp(1.5rem, 4vw, 3.5rem);
+  margin: 0 0 6rem;
+}
+
+/* A heading, then three */
+.page-content .sera .sera-group { margin: 0 0 6rem; }
+.page-content .sera .sera-group > .sera-copy { max-width: 40em; margin-bottom: 2.25rem; }
+.page-content .sera .sera-three,
+.page-content .sera .sera-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.25rem clamp(1.5rem, 3vw, 2.5rem);
+}
+.page-content .sera .sera-three h3,
+.page-content .sera .sera-grid h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 0 0 0.375rem;
+}
+.page-content .sera .sera-three p,
+.page-content .sera .sera-grid p {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
+/* ── Closing ──────────────────────────────────────────────────── */
+.page-content .sera .sera-closing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem clamp(1.5rem, 4vw, 3.5rem);
+  margin-bottom: 4rem;
+}
+.page-content .sera .sera-closing h2 { font-size: 1.375rem; margin-bottom: 0.625rem; }
+.page-content .sera .sera-closing p {
+  font-size: 0.9875rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+.page-content .sera .sera-closing p + p { margin-top: 0.75rem !important; }
+.page-content .sera .sera-closing a,
+.page-content .sera .sera-credits a,
+.page-content .sera .sera-meta a,
+.page-content .sera .sera-prose a { color: var(--text-primary); border-bottom: 1px solid var(--border-strong); }
+.page-content .sera .sera-closing a:hover,
+.page-content .sera .sera-credits a:hover,
+.page-content .sera .sera-meta a:hover,
+.page-content .sera .sera-prose a:hover { border-color: var(--text-primary); }
+.page-content .sera .sera-credits {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-tertiary);
+  max-width: 720px;
+}
+
+/* SERA's pages, at the foot of each */
+.page-content .sera .sera-foot {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 0.5px solid var(--border-default);
+  font-size: 0.9375rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+}
+.page-content .sera .sera-foot a { color: var(--text-secondary); }
+.page-content .sera .sera-foot a:hover { color: var(--text-primary); }
+.page-content .sera .sera-foot a[aria-current="page"] { color: var(--text-primary); }
+
+/* ── Support and privacy ──────────────────────────────────────── */
+.page-content .sera.sera-doc { max-width: 720px; margin: 0 auto; }
+.page-content .sera .sera-doc-head { margin: 3.5rem 0 2rem; }
+.page-content .sera .sera-crumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem !important;
+}
+.page-content .sera .sera-crumb img { width: 28px; height: 28px; margin: 0; }
+.page-content .sera .sera-crumb a { color: var(--text-secondary); }
+.page-content .sera .sera-crumb a:hover { color: var(--text-primary); }
+.page-content .sera .sera-doc-head h1 {
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  margin: 0 0 0.875rem;
+}
+.page-content .sera .sera-doc-head .sera-lede {
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0 !important;
+  max-width: none;
+}
+.page-content .sera .sera-updated { font-size: 0.9375rem; color: var(--text-secondary); margin-top: 0.75rem !important; }
+.page-content .sera .sera-prose h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  margin: 2.75rem 0 0.875rem;
+  scroll-margin-top: 1.5rem;
+}
+.page-content .sera .sera-prose h3 { font-size: 1.0625rem; font-weight: 600; margin: 1.75rem 0 0.5rem; scroll-margin-top: 1.5rem; }
+.page-content .sera .sera-prose p,
+.page-content .sera .sera-prose li { font-size: 1rem; line-height: 1.65; }
+.page-content .sera .sera-prose p { margin: 0 0 1rem !important; }
+.page-content .sera .sera-prose ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+.page-content .sera .sera-prose li { margin-bottom: 0.375rem; }
+
+/* ── Narrow ───────────────────────────────────────────────────── */
+@media (max-width: 860px) {
+  .page-content .sera .sera-stack,
+  .page-content .sera .sera-row,
+  .page-content .sera .sera-row.is-flipped { grid-template-columns: minmax(0, 1fr); margin-bottom: 4.5rem; }
+  .page-content .sera .sera-row.is-flipped .sera-copy { order: 0; }
+  .page-content .sera .sera-pair,
+  .page-content .sera .sera-closing { grid-template-columns: minmax(0, 1fr); }
+  .page-content .sera .sera-pair,
+  .page-content .sera .sera-group { margin-bottom: 4.5rem; }
+}
+@media (max-width: 640px) {
+  .page-content .sera .sera-three,
+  .page-content .sera .sera-grid { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+}
+/* The scenes switch to their phone designs in narrow columns; the slots follow. */
+@container sera (max-width: 759px) {
+  .page-content .sera .sera-hero-stage { aspect-ratio: 358 / 350; max-width: 358px; }
+}
+@container seras (max-width: 479px) {
+  .page-content .sera .sera-scene .sera-stage { max-width: 358px; }
+  .page-content .sera .sera-stage.is-cards { aspect-ratio: 358 / 356; }
+  .page-content .sera .sera-stage.is-changes { aspect-ratio: 358 / 356; }
+  .page-content .sera .sera-stage.is-fleet { aspect-ratio: 358 / 340; }
+}
+@media (max-width: 560px) {
+  .page-content .sera .sera-hero { margin-top: 2.5rem; }
+  .page-content .sera .sera-hero-stage { margin-bottom: 3.5rem; }
+  .page-content .sera .sera-doc-head { margin-top: 2.5rem; }
+}
+
+/* ── Support: contents, tables and questions ──────────────────── */
+.page-content .sera .sera-toc { margin: 0 0 2.5rem; padding: 1.25rem 1.5rem; border-radius: 12px; background: var(--bg-secondary); }
+.page-content .sera .sera-toc h2 { font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); margin: 0 0 0.625rem; }
+.page-content .sera .sera-toc ol { margin: 0; padding-left: 1.25rem; columns: 2; column-gap: 2rem; }
+.page-content .sera .sera-toc li { font-size: 0.9375rem; line-height: 1.5; margin: 0 0 0.3rem; break-inside: avoid; }
+.page-content .sera .sera-toc a { color: var(--text-primary); }
+.page-content .sera .sera-prose table { width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; font-size: 0.9375rem; display: block; overflow-x: auto; }
+.page-content .sera .sera-prose th,
+.page-content .sera .sera-prose td { text-align: left; vertical-align: top; padding: 0.5rem 0.875rem 0.5rem 0; border-bottom: 0.5px solid var(--border-default); line-height: 1.5; }
+.page-content .sera .sera-prose th { font-weight: 600; color: var(--text-secondary); }
+.page-content .sera .sera-prose code { font-size: 0.875em; padding: 0.1em 0.35em; border-radius: 5px; background: var(--bg-tertiary); overflow-wrap: anywhere; }
+.page-content .sera .sera-prose details { border-top: 0.5px solid var(--border-default); padding: 0.75rem 0; }
+.page-content .sera .sera-prose details:last-of-type { border-bottom: 0.5px solid var(--border-default); margin-bottom: 1.5rem; }
+.page-content .sera .sera-prose summary { font-weight: 600; cursor: pointer; font-size: 1rem; line-height: 1.5; }
+.page-content .sera .sera-prose details p { margin: 0.625rem 0 0 !important; }
+@media (max-width: 560px) {
+  .page-content .sera .sera-toc ol { columns: 1; }
+}

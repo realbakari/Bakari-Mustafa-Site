@@ -1,0 +1,62 @@
+/* SERA's cards in a conversation. Sizes from the app: 13pt titles, 12pt
+   second lines, 32 and 40pt icons, 12pt of padding, 16pt card corners. */
+
+.sec .se-pane {
+  -webkit-mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 84%, transparent 100%);
+}
+
+.sec-group {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 12.5px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--se-ink);
+}
+.sec-group__tick { flex: none; margin-top: 2px; color: var(--se-ink-2); }
+.sec-group__sentence { flex: 1; min-width: 0; }
+.sec-group__chevron { flex: none; margin-top: 2px; color: var(--se-ink-2); }
+
+.sec-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-left: 22px;
+}
+
+.sec-words { display: flex; flex-direction: column; gap: 2px; min-width: 0; flex: 1; }
+.sec-title { font-size: 13px; line-height: 1.3; font-weight: 500; color: var(--se-ink); white-space: nowrap; }
+.sec-sub { font-size: 12px; line-height: 1.3; color: var(--se-ink-2); white-space: nowrap; }
+.sec-buttons { display: flex; gap: 6px; flex: none; }
+.sec-caption { flex: 1; font-size: 12px; line-height: 1.3; font-weight: 500; color: var(--se-ink-2); white-space: nowrap; }
+
+.sec-app { display: flex; align-items: center; gap: 12px; }
+
+.sec-file { display: flex; flex-direction: column; gap: 10px; }
+.sec-file__head { display: flex; align-items: center; gap: 12px; }
+
+.sec-events { display: flex; flex-direction: column; gap: 10px; }
+.sec-events__head { display: flex; align-items: center; gap: 8px; }
+.sec-event { display: flex; align-items: stretch; gap: 8px; }
+.sec-event__time {
+  flex: none;
+  width: 58px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 12px;
+  line-height: 1.35;
+  font-variant-numeric: tabular-nums;
+  color: var(--se-ink);
+  white-space: nowrap;
+}
+.sec-event__time span + span { color: var(--se-ink-2); }
+.sec-event__rule { flex: none; width: 3px; border-radius: 2px; }
+.sec-event__words { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sec-event__fact { display: inline-flex; align-items: center; gap: 5px; }
+
+/* Compact: the cards take the column; the app's buttons stay beside it */
+.sec .ss-stage[data-layout="compact"] .sec-cards { padding-left: 0; }
+.sec .ss-stage[data-layout="compact"] .se-said { max-width: 92%; }

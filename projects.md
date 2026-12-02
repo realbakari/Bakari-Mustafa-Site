@@ -6,7 +6,7 @@ hide_title: true
 excerpt: Software I build and maintain, and the community organisations I work with.
 comments: false
 image: '/uploads/bakari_mustafa.jpg'
-description: Bakari Mustafa's projects, including Mavuno, The Message (Mac & iPhone), Enishi, Kora, GatherKit, Lumen, Relova, Mentors Outreach, Dzaleka Online, DzalekaPay, open-source tools, and community work.
+description: Bakari Mustafa's projects, including Mavuno, The Message (Mac & iPhone), Enishi, SERA, Kora, GatherKit, Lumen, Relova, Mentors Outreach, Dzaleka Online, DzalekaPay, open-source tools, and community work.
 ---
 {::nomarkdown}
 <div class="page-header projects-page-header" id="top">
@@ -15,7 +15,7 @@ description: Bakari Mustafa's projects, including Mavuno, The Message (Mac & iPh
 </div>
 
 <nav class="books-jump" aria-label="Jump to project category">
-  <a class="books-jump-link" href="#software"><span class="books-jump-label">Software</span><span class="books-jump-count">14</span></a>
+  <a class="books-jump-link" href="#software"><span class="books-jump-label">Software</span><span class="books-jump-count">15</span></a>
   <a class="books-jump-link" href="#community"><span class="books-jump-label">Community</span><span class="books-jump-count">5</span></a>
   <a class="books-jump-link" href="#earlier"><span class="books-jump-label">Earlier &amp; creative</span><span class="books-jump-count">4</span></a>
 </nav>
@@ -49,6 +49,15 @@ description: Bakari Mustafa's projects, including Mavuno, The Message (Mac & iPh
           <h3><a href="/enishi/">Enishi</a> <span class="project-domain">iPhone · iPad · Mac · Watch</span></h3>
           <p>A private notebook about the people in your life: what you talked about, what you promised, and the moments you shared. Stored as a folder of plain Markdown files, with no account and no tracking.</p>
           <p class="project-row-meta">Builder · <a href="https://apps.apple.com/us/app/enishi-people-notebook/id6836644802" target="_blank" rel="noopener noreferrer">On the App Store</a></p>
+        </div>
+      </li>
+
+      <li class="project-ledger-row">
+        <span class="project-ledger-when">2026</span>
+        <div class="project-ledger-body">
+          <h3><a href="/sera/">SERA</a> <span class="project-domain">Mac app</span></h3>
+          <p>An assistant that lives on your Mac. Press ⌥Space anywhere, then say or type what you want: simple things run on your Mac in about a second, and bigger work goes to Claude Code, Codex or Antigravity, with a full development workflow and fleets of agents. Local first, with no account and no analytics.</p>
+          <p class="project-row-meta">Builder</p>
         </div>
       </li>
 

@@ -253,3 +253,115 @@ Jekyll page, at 1280 and 390.
   - **`clipped`** while Today slides out under Ada's page during the push and back.
   - **`layout`** on the last entry, which runs off the window's foot with it.
   - **`jump`** on the quick log's text as each character is typed.
+
+## SERA (`src/se-hero`, `src/se-cards`, `src/se-changes`, `src/se-fleet`)
+
+Filmed with `film.mjs` (from the installed skill, `.agents/skills/stageshow/scripts/`) on the
+Jekyll page, at 1280 and 390. Every string a scene shows is checked against SERA's source and
+docs: the bar's placeholders and "in Safari" (`SERABar.swift`), the steps as SERA Core words them
+("Opened Notes", "Read 3 events", `NativeTools.swift`), the receipt (`AgentStore.swift`), the work
+group's sentence (`ToolPresentation.swift`), the cards (`Views/Cards/`), the Changes panel
+(`WorkbenchView.swift`) and the fleet card (`FleetCard.swift`). Sizes, radii and inks follow
+`Theme.swift`. The halo is SERA's mark from `SeraLogo.swift`'s geometry. The app and file icons
+are macOS's own, exported at 96 px; other icons are lucide, standing in for SF Symbols. The
+people, files, events and code are made up.
+
+All four scenes follow the site's theme (the body's `data-theme`).
+
+### Hero: SERA Bar (`src/se-hero`)
+
+- **Gold copied:** `raycast` (a launcher over an out-of-focus desktop, the menu bar as lines, keys
+  as the beats, no cursor) for the structure, and `ai-chat` for the answer (Working, then the
+  answer streaming in with its height, no sparkles and no purple). Framed as the page's other
+  heroes are: the window behind is one gutter in from the top and left and runs off the right and
+  the foot. A page with a warm picture across its top is open in it, so the bar's glass sits on the
+  picture and its run card reaches down over the page's lines.
+- **Story:** a desktop with a browser window. ⌥Space brings up SERA Bar, with "in Safari" beside
+  the field. "Open Notes and tell me what’s on tomorrow" is typed; Return sends it and the bar
+  grows its run card: the request, Opened Notes and Read 3 events (each with its app's icon), the
+  answer written in word by word as its space opens, and the receipt, Done · 1.2s · SERA Core ·
+  on-device. The halo turns while SERA works.
+  ⌥Space again puts the bar away, which is the loop's reset, with its cause on screen. About 12
+  seconds.
+- **Poster:** the answered run card with its receipt.
+- **Compact (358):** the desktop and the bar alone, a gutter from each side. The request is the
+  shorter "What’s on tomorrow?", with one step, so what is typed fits the field; no "in Safari",
+  New or Open in SERA.
+
+### Cards (`src/se-cards`), Changes (`src/se-changes`), Fleet (`src/se-fleet`)
+
+- **Gold copied:** `fade-crop` for all three (a window whole at the top and sides, fading out at
+  its foot by a mask, over what continues), with `ai-cards` for a thread whose cards stay in it
+  as the record, and `craft.md`'s rule for output that is the subject (a diff: real lines, short
+  and few).
+- **Stills.** Cards: one request, the sentence its steps fold into, and three cards (Notes, opened
+  and running; tomorrow's events as time blocks, all three whole; Launch plan.rtf with where it
+  lives, under the fade). Changes:
+  the panel's tabs, Uncommitted changes with its totals, Downloader.swift open to its numbered
+  diff. Fleet: the request (the user guide's own example), then the card: Fleet · Split · 3
+  members, the done line, a member that reported PASS and two at work, Open Board and Stop All.
+- **Compact (358):** the window keeps its size and runs off the right, as `fade-crop`'s does, so
+  it keeps a window's shape; everything with words stays in the stage. Cards drops the request
+  and the file card (the sentence becomes Opened Notes and checked 3 events); Changes shows three
+  tabs; Fleet shows the card alone, without its foot.
+
+### Checked
+
+- `--gate` ends `rehearsal passed` for every scene at 1280 and 390 on the Jekyll page: the hero's
+  full loop, its `--states` sheet and its reduced-motion poster, and each still. To let the gate
+  tell the kit's CSS from the scenes', SERA's build writes them to two files (see the README);
+  with one bundled file it reports `kit override` for the kit's own rules, as on the other pages.
+- Reduced motion: the hero's poster, which is also the page's fallback still. The fallback stills
+  (`assets/img/sera/hero.jpg`, `cards.jpg`, `changes.jpg`, `fleet.jpg`) were filmed from the page
+  with `--still --reduced --pad 0`.
+- The Jekyll page at 1280 and 390 in the light theme and at 1280 in the dark theme, with no
+  horizontal scroll, no console errors and no failed requests.
+- `tsc --noEmit` over `src/sera.tsx`.
+
+### Review
+
+A fresh-eye review (`references/review.md`) of the frames returned sixteen items. What changed:
+
+- **Fleet's pane stopped well above its foot.** The stage now ends just under the card.
+- **The hero's phone design was a third empty wallpaper.** The stage is 350 tall, not 420.
+- **The hero's bar read as a search field in the page's banner,** which was the wallpaper's own
+  blue. The page's picture is warm now and shorter, so the run card crosses from the picture onto
+  the page; the page's lines stop short of the right, where the keycaps show.
+- **The cards' fade ate the answer.** The events card comes second, whole, and the file card is
+  the one under the fade.
+- **The file's icon was a third party's PDF mark** (this Mac's default PDF app). The file is a
+  rich text document with TextEdit's icon.
+- **Changes at 390 faded its added lines.** The fade starts under them.
+- The two stills about one conversation share its title; the fleet's done line fits one line.
+
+What stands, with the reason:
+
+- **"Working…" over "Working 0:01".** SERA's run card shows both: the answer's place and the
+  footer's timer.
+- **The fleet card is quiet next to the others.** It is as SERA draws it: grey facts, a green
+  check for PASS, red only on Stop All.
+- **The keycaps' look** is the kit's own.
+- **The bar doesn't straddle the window's edge.** It sits where SERA puts it, centred near the
+  top of the screen; the window behind keeps the page's one gutter.
+
+
+### Not checked
+
+- Touch devices and Safari; filmed in headless Chrome only.
+- `film.mjs` marks the hero's loop `inconclusive` for sampling gaps in headless Chrome, not for a
+  finding. The Mac was busy while filming, so frames came 60 to 300 ms apart: the summon, the
+  run card's arrival, the answer opening and the dismiss were read from 500 ms sheets and one
+  60 ms pass, not frame by frame at 40 ms. Worth one more look at speed on a quiet machine.
+- The dark theme was checked by eye on the page, not through the gate.
+- What `film.mjs` still reports on the hero, each looked at:
+  - **`jump`** on the Return keycap (the kit's own keys) as it comes up.
+  - **`settle snap`** on the run card's receipt, by a different amount each run (7, 23, 45px) and
+    in some runs not at all. Two causes were found: a sampling gap while the kit's `Collapse`
+    above carries the footer down, and the loop's reset, which puts the card back while the bar
+    is hidden (320 ms after it has faded out). Neither showed in a frame.
+  - **`near-empty frames`** at 390 for under half a second between ⌥Space putting the bar away and
+    bringing it back: the desktop alone, which is the story.
+- Cards: **`near aligned`** on the events' times, which are right-aligned in their column, as
+  SERA draws them. Changes: **`near aligned`** between the window's title and the first tab.
+- The orb has no scene: its look is a live particle render that can't be drawn honestly in CSS.
+  The page describes it in words.
