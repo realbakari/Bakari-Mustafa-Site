@@ -1,0 +1,31 @@
+/* The fleet card: who is doing what. */
+
+.sef .se-pane {
+  -webkit-mask-image: linear-gradient(to bottom, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 95%, transparent 100%);
+}
+
+.sef-card { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+
+.sef-top { display: flex; flex-direction: column; gap: 3px; }
+.sef-head { display: flex; align-items: baseline; gap: 8px; }
+.sef-title { font-size: 12.5px; line-height: 1.3; font-weight: 500; color: var(--se-ink); white-space: nowrap; }
+.sef-usage { margin-left: auto; }
+.sef-done { font-size: 12.5px; line-height: 1.45; color: var(--se-ink); }
+.sef-done code { font-family: var(--se-mono); font-size: 11.5px; }
+
+.sef-members { display: flex; flex-direction: column; gap: 10px; padding: 2px 0; }
+.sef-member { display: flex; align-items: flex-start; gap: 8px; }
+.sef-glyph { flex: none; width: 15px; height: 17px; display: grid; place-items: center; }
+.sef .sef-pass { --ss-success: var(--se-success); }
+.sef-spin { color: var(--se-ink-2); }
+.sef-words { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sef-line { display: flex; align-items: baseline; gap: 6px; white-space: nowrap; }
+.sef-name { font-family: var(--se-mono); font-size: 12px; line-height: 1.4; font-weight: 600; color: var(--se-ink); }
+.sef-facts { font-size: 12px; line-height: 1.4; color: var(--se-ink-2); }
+.sef-timer { margin-left: 6px; font-variant-numeric: tabular-nums; }
+.sef-report { font-size: 12px; line-height: 1.4; color: var(--se-ink-2); }
+
+.sef-foot { display: flex; align-items: center; gap: 8px; }
+.sef-posts { flex: 1; font-size: 12px; line-height: 1.3; color: var(--se-ink-2); }
+.sef .sef-stop.ss-button { color: var(--se-danger); }
