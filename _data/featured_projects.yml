@@ -13,6 +13,11 @@
   url: /enishi/
   tags: [iPhone, Mac, Privacy]
 
+- title: SERA
+  description: An assistant that lives on your Mac. Press ⌥Space to ask; simple things run on-device, and bigger work goes to Claude Code, Codex, or Antigravity.
+  url: /sera/
+  tags: [Mac, AI, Developer Tools]
+
 - title: Kora
   description: A Mac app for community organisations to archive photos, videos, recordings, and documents with consent tracking and no cloud lock-in.
   url: /kora/

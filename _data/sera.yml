@@ -1,0 +1,15 @@
+# SERA for Mac: one place for the details the SERA pages share.
+
+# Shown on the support and privacy pages. The site's public address (as for the other apps).
+support_email: bakari@bakarimustafa.com
+
+# The Download for Mac button. SERA is a direct download, published on
+# github.com/realbakari/SERA-releases, the public repository its updates come from. Every
+# release uploads a disk image named SERA.dmg (SERA's scripts/release.sh), so this link
+# always gets the latest.
+mac_download_url: "https://github.com/realbakari/SERA-releases/releases/latest/download/SERA.dmg"
+mac_releases_url: "https://github.com/realbakari/SERA-releases/releases"
+minimum_macos: "26"
+
+# Dates shown on the policy page.
+privacy_updated: "3 December 2026"
