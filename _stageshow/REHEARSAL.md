@@ -254,7 +254,7 @@ Jekyll page, at 1280 and 390.
   - **`layout`** on the last entry, which runs off the window's foot with it.
   - **`jump`** on the quick log's text as each character is typed.
 
-## SERA (`src/se-hero`, `src/se-cards`, `src/se-changes`, `src/se-fleet`)
+## SERA (`src/se-hero`, `src/se-apps`, `src/se-cards`, `src/se-changes`, `src/se-fleet`)
 
 Filmed with `film.mjs` (from the installed skill, `.agents/skills/stageshow/scripts/`) on the
 Jekyll page, at 1280 and 390. Every string a scene shows is checked against SERA's source and
@@ -266,7 +266,7 @@ group's sentence (`ToolPresentation.swift`), the cards (`Views/Cards/`), the Cha
 are macOS's own, exported at 96 px; other icons are lucide, standing in for SF Symbols. The
 people, files, events and code are made up.
 
-All four scenes follow the site's theme (the body's `data-theme`).
+All five scenes follow the site's theme (the body's `data-theme`).
 
 ### Hero: SERA Bar (`src/se-hero`)
 
@@ -287,6 +287,36 @@ All four scenes follow the site's theme (the body's `data-theme`).
 - **Compact (358):** the desktop and the bar alone, a gutter from each side. The request is the
   shorter "What’s on tomorrow?", with one step, so what is typed fits the field; no "in Safari",
   New or Open in SERA.
+
+### Using an app (`src/se-apps`)
+
+Added 4 December 2026 with the page's rewrite. Strings from `ComputerOverlay.swift` ("SERA is
+using Mail", Stop, "Press Escape twice to stop"), `ComputerUse.swift` and `OrbPopups.swift`
+("Needs your yes", "Your OK?", "Let SERA press “Send” in Mail? This can’t be undone.", Approve,
+Don’t). The pointer's outline is `PointerShape`'s. The captions are the agent's own note on each
+step, so their words are examples. Mail's icon is macOS's own.
+
+- **Gold copied:** `presence` (a name riding beside a cursor) for SERA's pointer and its caption,
+  on the hero's desktop.
+- **Story:** a reply is open in Mail. SERA's bar comes up and its pointer travels to the message,
+  "Writing the reply", and the words are typed. The pointer goes to Send and stops: "Needs your
+  yes", and the question opens. Your own pointer (the kit's) presses Approve and leaves; only then
+  does SERA's press Send, which becomes Sent. The bar and pointer leave, the window goes, and the
+  next reply is the loop's reset. About 14 seconds.
+- **Poster:** the question open, SERA's pointer waiting on Send.
+- **Compact (358 × 296):** no menu bar and no bar. The window is a gutter from the top and sides
+  and runs off the foot, without its Subject line; the question sits over its lower part. The
+  caption sits under the pointer, and to its left at Send.
+- **Checked:** `--gate` ends `rehearsal passed` at 1280, at 390 and at 1280 `--dark`; the poster
+  filmed `--still --reduced --pad 0` is `assets/img/sera/apps.jpg`; `tsc --noEmit` over
+  `src/sera.tsx`; the page by eye at 1280 and 390.
+- **Still reported, on purpose:** `near aligned` between the question and Approve's label, which
+  sits inside its button; `jump` on the caret as each character is typed; `near-empty frames` at
+  390 for a quarter second while the sent message leaves and the next opens.
+- **Not checked:** no fresh-eye review by a second reader; smoothness frame by frame (the film is
+  marked `inconclusive` for sampling gaps, as the hero's is); Safari and touch devices.
+- `film.mjs` didn't exit after its report on this machine (Node 26), so it was run as its own
+  child (`FILM_CHILD=1`) and stopped once the report was written.
 
 ### Cards (`src/se-cards`), Changes (`src/se-changes`), Fleet (`src/se-fleet`)
 

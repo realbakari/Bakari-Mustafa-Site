@@ -6,23 +6,23 @@ hide_title: true
 full_width: true
 comments: false
 # The Download for Mac button links to site.data.sera.mac_download_url (_data/sera.yml).
-excerpt: "An assistant that lives on your Mac. Press ⌥Space anywhere, then say or type what you want. Simple things run on your Mac in about a second; bigger work goes to Claude Code, Codex or Antigravity."
-description: "SERA is an assistant for the Mac. Press Option-Space anywhere, then say or type what you want. Simple requests run on your Mac in about a second; bigger work goes to an agent you already use: Claude Code, Codex or Antigravity. With a desktop orb you can talk to, cards that show what was touched, a full development workflow and fleets of agents. For macOS 26 on Apple silicon."
+excerpt: "Ask your Mac, and watch it get done. Press ⌥Space in any app, then say or type what you want. SERA uses your apps while you watch, and asks before anything that can’t be undone."
+description: "SERA is an assistant for the Mac. Press Option-Space anywhere, then say or type what you want. Simple requests run on your Mac in about a second; bigger work goes to an agent you already use: Claude Code, Codex or Antigravity. It uses your apps while you watch and asks before anything that can’t be undone. For macOS 26 on Apple silicon."
 image: "/assets/img/sera/icon-512.png"
 ---
 
-<link rel="stylesheet" href="/assets/css/sera.css?v=1">
-<link rel="stylesheet" href="/assets/js/sera/kit/stageshow.css?v=1">
-<link rel="stylesheet" href="/assets/js/sera/stages.css?v=1">
-<script src="/assets/js/sera/stages.js?v=1" defer></script>
+<link rel="stylesheet" href="/assets/css/sera.css?v=3">
+<link rel="stylesheet" href="/assets/js/sera/kit/stageshow.css?v=3">
+<link rel="stylesheet" href="/assets/js/sera/stages.css?v=3">
+<script src="/assets/js/sera/stages.js?v=3" defer></script>
 
 <div class="sera">
 
 <div class="sera-hero">
   <img class="sera-icon" src="/assets/img/sera/icon.png" alt="The SERA app icon: a white dot inside two open rings, one white and one blue, on black" width="104" height="104">
-  <p class="sera-eyebrow">For Mac</p>
-  <h1>SERA</h1>
-  <p class="sera-lede">An assistant that lives on your Mac. Press <span class="sera-kbd">⌥Space</span> anywhere, then say or type what you want, and SERA gets it done.</p>
+  <p class="sera-eyebrow">SERA for Mac</p>
+  <h1>Ask your Mac.<br>Watch it get done.</h1>
+  <p class="sera-lede">SERA lives on your Mac. Press <span class="sera-kbd">⌥Space</span> in any app, say or type what you want, and it does the work in front of you. It asks before anything that can’t be undone.</p>
   <div class="sera-actions">
     <a class="sera-button" href="{{ site.data.sera.mac_download_url }}">Download for Mac</a>
   </div>
@@ -33,27 +33,30 @@ image: "/assets/img/sera/icon-512.png"
   <img class="sera-stage-fallback" src="/assets/img/sera/hero.jpg" width="2000" height="1120" alt="">
 </div>
 
-<section class="sera-stack" id="features">
+<section class="sera-stack is-lead" id="features">
   <div class="sera-copy">
-    <h2>On your Mac, wherever you are</h2>
-    <p>SERA Bar is a floating glass bar that appears over whatever you’re doing. It knows which app you’re in, shows the work as it happens, and never takes you away from your app. Close it and the work keeps going.</p>
+    <p class="sera-label">In your apps</p>
+    <h2>It uses your apps, and you watch every step</h2>
+    <p>Ask in plain words: “Reply to Ada in Mail: Friday works”. SERA’s own pointer travels to each thing before it acts, and a line beside it says what it’s doing. Your pointer stays yours.</p>
   </div>
   <ul class="sera-points">
-    <li>Press <span class="sera-kbd">⌥Space</span> to type, or <span class="sera-kbd">⌃⌥Space</span> to talk.</li>
-    <li>Say “Hey SERA”, if you turn the wake word on.</li>
-    <li>Ask from the menu bar, a desktop widget, Control Center or Siri.</li>
-    <li>Follow-ups within five minutes continue the same request.</li>
+    <li>Before Send, Pay or Delete it stops on the button and asks for your OK.</li>
+    <li>It never types a password. The bar says “Over to you”, and it waits.</li>
+    <li>It reads a window as text, and reads back what it typed to check the words are there.</li>
   </ul>
 </section>
 
+<div class="sera-stage sera-hero-stage sera-apps-stage" id="se-apps-stage" role="img" aria-label="SERA using Mail on a Mac desktop. A reply to Ada Okafor is open, with the subject Re: Friday review. A bar at the foot of the screen reads SERA is using Mail, with a Stop button. SERA’s own pointer, a white arrow with a warm light at its tip, travels to the message with the caption Writing the reply, and the words Friday works. 3:00 at the studio? are typed. The pointer then goes to the Send button and stops, with the caption Needs your yes, and a card asks: Your OK? Let SERA press Send in Mail? This can’t be undone. Approve, or Don’t. Your own pointer presses Approve, SERA’s pointer presses Send, and the message goes.">
+  <img class="sera-stage-fallback" src="/assets/img/sera/apps.jpg" width="2000" height="1120" loading="lazy" alt="">
+</div>
+
 <section class="sera-row">
   <div class="sera-copy">
-    <h2>It works your Mac, and shows you what it touched</h2>
-    <p>Simple requests are handled by SERA Core, on your Mac, in about a second: open an app, find a file, check tomorrow’s calendar, add a reminder, change a setting. Everything it does can be undone or only reads.</p>
+    <p class="sera-label">On your Mac</p>
+    <h2>Simple things take about a second</h2>
+    <p>Open an app, find a file, check tomorrow’s calendar, add a reminder, change a setting. SERA Core handles these on your Mac, with no agent and no network. Everything it does either only reads or can be undone.</p>
     <ul class="sera-points">
-      <li>Apps, files, calendar, reminders, notes, contacts, music, Shortcuts, the clipboard and system settings.</li>
-      <li>The conversation shows cards, not raw output: the real app with its icon, the file and where it lives, the day’s events.</li>
-      <li>Each card has the buttons that make sense for it, like Open, Reveal and Mention.</li>
+      <li>You get cards, not raw output: the app with its icon, the file and where it lives, the day’s events.</li>
       <li>The receipt says who handled it: “Done · 0.9s · SERA Core · on-device”.</li>
     </ul>
   </div>
@@ -66,13 +69,13 @@ image: "/assets/img/sera/icon-512.png"
 
 <section class="sera-row is-flipped">
   <div class="sera-copy">
-    <h2>Bigger work goes to an agent</h2>
-    <p>SERA drives the coding agents you already have: Claude Code, Codex and Antigravity. Open a project, ask, and read exactly what changed, file by file, before you keep any of it.</p>
+    <p class="sera-label">In your code</p>
+    <h2>Bigger work goes to an agent you already use</h2>
+    <p>SERA drives Claude Code, Codex and Antigravity. Open a project, ask, and read what changed, file by file, before you keep any of it.</p>
     <ul class="sera-points">
-      <li>Changes: a numbered diff for every file, for one request or the whole branch. Stage a file, or revert it.</li>
-      <li>Undo a request, and put the project’s files back to how they were before it.</li>
+      <li>A numbered diff for every file. Stage a file, or revert it.</li>
+      <li>Undo a request, and the project’s files go back to how they were.</li>
       <li>Commit, push and open a pull request. Pushing always asks first.</li>
-      <li>A terminal, a file browser, a preview of the site you’re building, and the iOS Simulator for Apple projects.</li>
     </ul>
   </div>
   <div class="sera-scene">
@@ -84,12 +87,11 @@ image: "/assets/img/sera/icon-512.png"
 
 <section class="sera-row">
   <div class="sera-copy">
-    <h2>Fleets: several agents, one request</h2>
-    <p>For work that splits into pieces, a fleet puts several agents on the same request at once. The conversation’s agent plans who does what, and you review the plan before anything starts.</p>
+    <p class="sera-label">Fleets</p>
+    <h2>Put several agents on one request</h2>
+    <p>A fleet splits the work, races for the best result, or has it reviewed. You read the plan before anything starts.</p>
     <ul class="sera-points">
-      <li>Split the work, race for the best result, or have it reviewed.</li>
-      <li>Authors each work in their own copy of your folder, and a verifier checks what they did.</li>
-      <li>Members talk on one shared board, which you can read and post to.</li>
+      <li>Each author works in its own copy of your folder, and a verifier checks the result.</li>
       <li>Nothing reaches your folder until you land it.</li>
     </ul>
   </div>
@@ -100,44 +102,62 @@ image: "/assets/img/sera/icon-512.png"
   </div>
 </section>
 
-<div class="sera-pair">
-  <section class="sera-copy">
-    <h2>An orb you can talk to</h2>
-    <p>SERA can sit on your desktop as an orb, just above the wallpaper. Click it and talk. It answers out loud in a natural voice that runs on your Mac, shows what it’s doing in a caption underneath, and listens for your follow-up.</p>
-  </section>
-  <section class="sera-copy">
-    <h2>You decide how much it may do</h2>
-    <p>Each conversation has an autonomy mode: Ask first, Auto-edit or Full control. In Full control, routine actions run without asking and each agent’s own safety check stops for risky ones. SERA’s danger check marks things like recursive deletes, <code>sudo</code> and force-pushes in red, in every mode.</p>
-  </section>
-</div>
-
 <section class="sera-group">
-  <div class="sera-copy"><h2>Also in SERA</h2></div>
+  <div class="sera-copy">
+    <p class="sera-label">Through the day</p>
+    <h2>It does more than answer</h2>
+  </div>
   <div class="sera-grid">
-    <div><h3>Brief me</h3><p>A briefing built on your Mac from your calendar, your reminders, your Mac’s state and the work that finished since the last one.</p></div>
-    <div><h3>Plan first</h3><p>The agent investigates and proposes a plan without changing anything. You start it, or keep planning.</p></div>
-    <div><h3>Memory</h3><p>A file of lasting facts that every agent sees, which you can read and edit in Settings.</p></div>
-    <div><h3>Siri, widgets and links</h3><p>“Ask SERA” in Siri and Shortcuts, a desktop widget, Control Center controls, and <code>sera://</code> links that can fill in the bar but never send.</p></div>
-    <div><h3>Models and effort</h3><p>Choose the model and effort for each conversation from the list the agent reports, and see how full its context is.</p></div>
-    <div><h3>Hand off</h3><p>Continue a conversation in a copy, or with another agent, which is handed a digest of the work so far.</p></div>
-    <div><h3>Alerts</h3><p>A notification when memory is critically short, the Mac is hot, or the battery or disk is low, each with an Ask SERA action.</p></div>
-    <div><h3>Separate branch folders</h3><p>Check the project out again in its own folder on a new branch, so the work can’t collide with yours.</p></div>
-    <div><h3>Review comments</h3><p>Click a line in a diff, write a comment, and it goes along with your next message.</p></div>
+    <div><h3>Talk to it</h3><p>Press <span class="sera-kbd">⌃⌥Space</span>, say “Hey SERA”, or click the orb on your desktop. It answers out loud, in a voice that runs on your Mac.</p></div>
+    <div><h3>It briefs you</h3><p>Say “Brief me” for today’s events, what’s due, and the work that finished since last time.</p></div>
+    <div><h3>It works on a schedule</h3><p>Give a routine a request and a time. With no one there to ask, it leaves drafts and never sends, pays or deletes.</p></div>
+    <div><h3>It remembers</h3><p>What you tell it to remember goes in one file that every agent reads. You can open it and edit it.</p></div>
+    <div><h3>It plans first</h3><p>Turn on Plan First and the agent looks into the work and proposes a plan, changing nothing until you start it.</p></div>
+    <div><h3>It’s where you already are</h3><p>Ask from the menu bar, Siri, Shortcuts, a desktop widget or Control Center.</p></div>
   </div>
 </section>
 
-<div class="sera-closing">
-  <section>
-    <h2>Local first</h2>
-    <p>SERA Core, speech recognition, the voice and the wake word run on your Mac. Conversations and memory are kept on your Mac, there are no analytics, and nothing is sent to SERA’s developer.</p>
-    <p>A request goes to an agent’s provider only when that agent handles it, under your own account with them. The details are in the <a href="/sera/privacy/">privacy policy</a>.</p>
-  </section>
-  <section>
-    <h2>Getting SERA</h2>
-    <p>SERA is a <a href="{{ site.data.sera.mac_download_url }}">direct download</a> for Macs with Apple silicon running macOS {{ site.data.sera.minimum_macos }} or later, and it checks for its own updates. SERA Core needs Apple Intelligence turned on; without it, every request goes to an agent.</p>
-    <p>For bigger work you need at least one agent installed and signed in: Claude Code, Codex or Antigravity. <a href="/sera/support/">Support</a> has the steps.</p>
-  </section>
-</div>
+<section class="sera-group">
+  <div class="sera-copy">
+    <p class="sera-label">You stay in charge</p>
+    <h2>Nothing that matters happens without you</h2>
+  </div>
+  <div class="sera-guard">
+    <div>
+      <div class="sera-mini" aria-hidden="true">
+        <div class="sera-mini-ask">
+          <span class="sera-mini-tag">Your OK?</span>
+          <span class="sera-mini-line">Let SERA press “Send” in Mail?</span>
+          <span class="sera-mini-btns"><b>Approve</b><i>Don’t</i></span>
+        </div>
+      </div>
+      <h3>It asks before what can’t be undone</h3>
+      <p>Sending, paying, deleting and pushing wait for your yes. Stop is always in the bar, and pressing Escape twice stops it too.</p>
+    </div>
+    <div>
+      <div class="sera-mini" aria-hidden="true">
+        <div class="sera-mini-modes"><b>Ask first</b><i>Auto-edit</i><i>Full control</i></div>
+      </div>
+      <h3>You set how far it goes</h3>
+      <p>Each conversation has a mode, and you choose which apps SERA may use. Recursive deletes, <code>sudo</code> and force-pushes are marked in red in every mode.</p>
+    </div>
+    <div>
+      <div class="sera-mini" aria-hidden="true">
+        <div class="sera-mini-receipt">Done · 0.9s · SERA Core · on-device</div>
+      </div>
+      <h3>It stays on your Mac</h3>
+      <p>SERA Core, speech, the voice and the wake word run on your Mac. There are no analytics. A request reaches an agent’s provider only when that agent handles it, under your own account. <a href="/sera/privacy/">Privacy policy</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sera-get">
+  <h2>Get SERA</h2>
+  <p>A direct download for Macs with Apple silicon running macOS {{ site.data.sera.minimum_macos }} or later. SERA Core needs Apple Intelligence turned on. Bigger work needs one agent installed and signed in: Claude Code, Codex or Antigravity. <a href="/sera/support/">Support</a> has the steps.</p>
+  <div class="sera-actions">
+    <a class="sera-button" href="{{ site.data.sera.mac_download_url }}">Download for Mac</a>
+  </div>
+</section>
 
 <p class="sera-credits">The scenes on this page are drawn from SERA’s interface. The people, files and events in them are made up. SERA is made by Bakari Mustafa. Claude Code, Codex and Antigravity are products of their own makers, which SERA runs when you have installed them.</p>
 

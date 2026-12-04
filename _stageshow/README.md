@@ -3,7 +3,7 @@
 The animated scenes on `/the-message/mac/` (the hero and Sunday), `/gatherkit/` (the
 check-in hero), `/kora/` (the import hero, the inspector and duplicates), `/takumi/`
 (the Palette previewing themes), `/enishi/` (the quick log and Today on iPhone) and `/sera/`
-(SERA Bar over a desktop, and stills of the cards, the Changes panel and a fleet), built with the
+(SERA Bar over a desktop, SERA using Mail, and stills of the cards, the Changes panel and a fleet), built with the
 [Stageshow](LICENSE-stageshow) kit (MIT). `kit/` is the kit as it ships (version 1.1.1),
 without its brand artwork. The scenes are in `src/`: `tm-*` for The Message, `gk-*` for
 GatherKit, `ko-*` for Kora, `tk-*` for Takumi, `en-*` for Enishi, `se-*` for SERA. Kora's scenes import the kit file by file through

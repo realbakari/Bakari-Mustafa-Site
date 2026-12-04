@@ -13,6 +13,7 @@ export const ICON = {
   calendar: '/assets/img/sera/scene/calendar.png',
   safari: '/assets/img/sera/scene/safari.png',
   document: '/assets/img/sera/scene/document.png',
+  mail: '/assets/img/sera/scene/mail.png',
 }
 
 /** An app's or file's own icon. */
